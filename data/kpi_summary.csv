@@ -1,0 +1,5 @@
+product_category,total_records,total_demand_units,avg_daily_demand,avg_promo_demand,avg_non_promo_demand,promo_lift_pct
+Electronics,23743,3367564.0,141.83,168.67,129.61,30.1
+Apparel,23500,3350972.0,142.59,170.47,130.0,31.1
+Furniture,23752,3349207.0,141.01,166.9,129.0,29.4
+Groceries,23474,3330337.0,141.87,168.79,129.52,30.3
