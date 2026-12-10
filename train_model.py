@@ -17,7 +17,7 @@ feature_cols = [
     ]
 ]
 
-# Time-aware split: pehle 80% dates train, aakhri 20% dates test
+# Time-aware split: before 80% dates train, after 20% dates test
 split_idx = int(len(df_encoded) * 0.8)
 train_df = df_encoded.iloc[:split_idx]
 test_df = df_encoded.iloc[split_idx:]
